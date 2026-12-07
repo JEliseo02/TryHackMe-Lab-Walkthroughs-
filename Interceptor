@@ -7,3 +7,9 @@ Using your proxy skills, intercept the requests, analyse how the application pro
 If you understand the flow well enough, a small change in the request might be all it takes to bypass the intended controls. 
 Fire up your proxy, intercept the traffic, and see if you can manipulate the requests to take control of the system.
 
+Let's start this assignment by doing a port lookup as well as a gobuster scan 
+Open Ports 
+
+22/tcp open  ssh     OpenSSH 8.2p1 Ubuntu 4ubuntu0.7 (Ubuntu Linux; protocol 2.0)
+53/tcp open  domain  ISC BIND 9.16.1 (Ubuntu Linux)
+80/tcp open  http    Apache httpd 2.4.41 ((Ubuntu))
